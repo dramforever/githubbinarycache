@@ -1,0 +1,9 @@
+StorePath: /nix/store/c04sqfi2pnnzqfp00wf4061hsp9189q7-woof
+URL: nar/1drmyslshqsl68b9hrbx5ks1wrky982q5rp3nfckjh16p7ks8bzi.nar.zst
+Compression: zstd
+FileHash: sha256:1drmyslshqsl68b9hrbx5ks1wrky982q5rp3nfckjh16p7ks8bzi
+FileSize: 93
+NarHash: sha256:11spsif4g4r8z5dhb7dlhlk01dvg5ilbyk6ivgbbildijgw5r3s9
+NarSize: 120
+References: 
+CA: fixed:sha256:1nzih3bq32rq25xp8mgnl6j7q5zwancfiplx9iphpbm5y8kdzpjw

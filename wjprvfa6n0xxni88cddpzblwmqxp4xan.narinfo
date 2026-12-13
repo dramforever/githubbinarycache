@@ -1,0 +1,9 @@
+StorePath: /nix/store/wjprvfa6n0xxni88cddpzblwmqxp4xan-meow
+URL: nar/1082ksjxghvs5vjhnpr5715jg6qb93sj05ij8f46wfbj7spncvdf.nar.zst
+Compression: zstd
+FileHash: sha256:1082ksjxghvs5vjhnpr5715jg6qb93sj05ij8f46wfbj7spncvdf
+FileSize: 91
+NarHash: sha256:0cllgc4yhq486h697n3nigjn5dbjv6xnm44g5sjy858yz48lgpla
+NarSize: 120
+References: 
+CA: fixed:sha256:01j16i0rxjr0qrq9rblnf5ck5w98q2scdq071fvsfrf9ikzxiw5h
